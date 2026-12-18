@@ -18,7 +18,7 @@ var w = map[rune]int{
 var iw = "roygbv"
 
 func main() {
-	// part1()
+	part1()
 	part2()
 }
 
